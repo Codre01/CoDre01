@@ -1,11 +1,99 @@
+<h1 align="center">Paul Kolade Olaoye</h1>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@codre_01) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/paul-kolade-olaoye-5347091b6) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Codre_01) 
+<p align="center">
+  <strong>Senior Software Developer | Backend Engineer | System Design & Cloud Infrastructure</strong>
+</p>
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Type-graphql](https://img.shields.io/badge/-TypeGraphQL-%23C04392?style=for-the-badge) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+<p align="center">
+  I build software with the whole system in mind.
+</p>
+
+<p align="center">
+  <a href="https://paulolaoye.com"><img src="https://img.shields.io/badge/Portfolio-FACC15?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/paul-kolade-olaoye/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:olaoyepaulkolade@gmail.com"><img src="https://img.shields.io/badge/Email-FACC15?style=for-the-badge&logo=gmail&logoColor=111111" alt="Email"></a>
+  <a href="https://x.com/Codre_01"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=CoDre01&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About me
+
+I'm a software engineer based in Lagos, Nigeria, with 5+ years of professional experience building production software across fintech, SaaS, logistics and digital products.
+
+I take ownership of software from architecture and development to deployment. I enjoy solving complex backend problems, designing dependable systems, building useful products and making infrastructure repeatable.
+
+- **Product engineering:** Independently architected, developed and deployed 16 production SaaS platforms at Fuzcore.
+- **Financial technology:** Build financial software, document intelligence systems and cloud infrastructure at Finzla.
+- **Infrastructure as Code:** Created reusable Terraform tooling for AWS and Azure deployments across African cloud regions.
+- **Open source:** Contribute to projects covering distributed systems, release automation and software tooling.
+
+My engineering priorities are security, reliability, performance and scalability.
+
+## Engineering focus
+
+| Area | Focus |
+| --- | --- |
+| **Backend engineering** | APIs, microservices, financial workflows, asynchronous processing and real-time systems |
+| **System design** | Service boundaries, distributed systems, caching, load balancing, rate limiting, data modelling and failure handling |
+| **Cloud & infrastructure** | Terraform, cloud networking, containerised deployments, CI/CD and multi-environment infrastructure |
+| **AI engineering** | LLM integrations, retrieval-augmented generation, OCR and document intelligence |
+| **Full-stack products** | End-to-end development, product architecture and accessible user experiences |
+
+## Selected open-source projects
+
+### [Africa Terraform Config](https://github.com/Codre01/africa-terraform-config)
+
+![Terraform](https://img.shields.io/badge/Terraform-FACC15?style=flat-square&logo=terraform&logoColor=111111) ![AWS](https://img.shields.io/badge/AWS-111111?style=flat-square&logo=amazonwebservices&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-111111?style=flat-square&logoColor=white)
+
+An open-source Infrastructure as Code toolkit for organisations building in African cloud regions.
+
+- 14 reusable AWS and Azure modules and 9 example infrastructure stacks.
+- Networking, compute, databases, storage, monitoring and multi-region infrastructure patterns.
+- Automated validation, security-conscious defaults and CI/CD workflows.
+
+[Explore the repository](https://github.com/Codre01/africa-terraform-config)
+
+### [Node.js RAG Module](https://github.com/Codre01/nodejs-rag-module)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-FACC15?style=flat-square&logo=typescript&logoColor=111111) ![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=node.js&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-111111?style=flat-square&logo=sqlite&logoColor=white)
+
+A TypeScript library for local text embeddings, vector storage, semantic search and retrieval-augmented generation, with support for SQLite, PostgreSQL and MySQL workflows.
+
+[View source](https://github.com/Codre01/nodejs-rag-module) · [View NPM package](https://www.npmjs.com/package/nodejs-rag-module)
+
+## Open-source contributions
+
+| Project | Contribution |
+| --- | --- |
+| [System Design Mastery](https://github.com/mannietech15/system-design-mastery) | Strengthened positive-number validation and added regression tests across five system design chapters, including rate limiting, circuit breakers, distributed locks and idempotency. [Merged PR #106](https://github.com/mannietech15/system-design-mastery/pull/106) |
+| [ShareBox](https://github.com/Bolutifebabs8/ShareBox) | Contributed Windows and Linux release automation, multi-file ZIP downloads and activity history to a local-network file sharing application. [Merged PR #2](https://github.com/Bolutifebabs8/ShareBox/pull/2) |
+
+## Selected product work
+
+| Product | Engineering contribution |
+| --- | --- |
+| [Finzla](https://finzla.com) | Financial technology, secure backend systems, document intelligence and AWS infrastructure |
+| [UNEE](https://uneeapp.com) | Payment workflows, event and community features, payout integrity and asynchronous AI moderation |
+| [Allroundar](https://allroundar.com) | Event-driven logistics services, asynchronous messaging and real-time tracking |
+| [Yacht Crew Center](https://www.yachtcrewcenter.com/) | AI-assisted processing and structuring of spreadsheet data |
+
+## Technology foundation
+
+| Discipline | Technologies |
+| --- | --- |
+| **Backend** | TypeScript, Node.js, NestJS, Python, FastAPI, REST, GraphQL |
+| **Data & messaging** | PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, BullMQ, AWS SQS |
+| **Infrastructure** | Terraform, AWS, Azure, Docker, Kubernetes, NGINX, Linux, GitHub Actions |
+| **Frontend** | React, Next.js, React Native, Tailwind CSS |
+| **Observability** | Sentry, OpenTelemetry, Prometheus, Grafana |
+
+**Current technical direction:** Deepening my expertise in Go, Rust, distributed systems and cloud-native architecture.
+
+## Connect
+
+I'm open to senior backend and full-stack product engineering opportunities worldwide, open-source collaboration and conversations about system design and infrastructure engineering.
+
+<p align="center">
+  <strong><a href="https://paulolaoye.com">paulolaoye.com</a></strong> · <a href="https://www.linkedin.com/in/paul-kolade-olaoye/">LinkedIn</a> · <a href="mailto:olaoyepaulkolade@gmail.com">Email</a>
+</p>
